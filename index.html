@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StepFun Coding Plan - Intelligent Coding Assistant</title>
+    <meta name="description"
+        content="Subscribe to StepFun's Coding Plan. Access the powerful Step 3.5 Flash model for efficient, agentic coding assistance.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Promo Banner -->
+    <div class="promo-banner">
+        <span>🎉 首发特惠：所有套餐限时 <strong>30% OFF</strong></span>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"
+                    class="logo-icon">
+                    <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="url(#paint0_linear)" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M2 17L12 22L22 17" stroke="url(#paint0_linear)" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                    <path d="M2 12L12 17L22 12" stroke="url(#paint0_linear)" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                    <defs>
+                        <linearGradient id="paint0_linear" x1="2" y1="2" x2="22" y2="22" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#FBBF24" />
+                            <stop offset="1" stop-color="#F59E0B" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span class="brand-name">StepFun</span>
+            </div>
+            <div class="nav-links">
+                <a href="#features">能力</a>
+                <a href="#pricing">价格</a>
+                <a href="#faq">常见问题</a>
+                <a href="https://platform.stepfun.ai" class="btn btn-sm btn-outline">控制台</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-glow"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="badge-pill">Step 3.5 Flash</div>
+                <h1>Code with Agentic Intelligence</h1>
+                <p class="hero-sub">
+                    快、准、稳的智能编程助手。基于千亿参数 MoE 架构，支持 256K 超长上下文，
+                    实现 100-300 tok/s 的极致生成速度。
+                </p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-value">74.4%</span>
+                        <span class="stat-label">SWE-bench Verified</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-value">300 t/s</span>
+                        <span class="stat-label">Max Speed</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-value">256K</span>
+                        <span class="stat-label">Context Window</span>
+                    </div>
+                </div>
+                <div class="hero-cta">
+                    <a href="#pricing" class="btn btn-primary btn-lg btn-glow">立即订阅 <i
+                            class="fas fa-arrow-right"></i></a>
+                    <a href="https://github.com/stepfun-ai/Step-3.5-Flash" target="_blank" class="btn btn-text"><i
+                            class="fab fa-github"></i> 查看开源模型</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>选择适合您的 Coding Plan</h2>
+                <p>简单透明的定价，按需选择，随时升级</p>
+
+                <div class="billing-toggle">
+                    <span class="toggle-label">月付</span>
+                    <label class="switch">
+                        <input type="checkbox" id="billing-switch">
+                        <span class="slider round"></span>
+                    </label>
+                    <span class="toggle-label active">年付 <span class="discount-badge">省 20%</span></span>
+                </div>
+            </div>
+
+            <div class="pricing-grid">
+                <!-- Starter Tier -->
+                <div class="pricing-card">
+                    <div class="card-header">
+                        <h3>Starter</h3>
+                        <p class="desc">适合入门级开发场景，满足基础开发需求</p>
+                    </div>
+                    <div class="price-container">
+                        <div class="price-monthly show">
+                            <span class="currency">¥</span><span class="amount">29</span><span class="period">/月</span>
+                            <div class="usd-price">≈ $5 /mo</div>
+                        </div>
+                        <div class="price-yearly">
+                            <span class="currency">¥</span><span class="amount">279</span><span class="period">/年</span>
+                            <div class="usd-price">≈ $48 /yr</div>
+                        </div>
+                    </div>
+                    <a href="https://platform.stepfun.ai/subscribe?plan=starter"
+                        class="btn btn-outline btn-block">立即订阅</a>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check"></i> <strong>100 prompts</strong> / 5小时</li>
+                        <li><i class="fas fa-check"></i> 支持 Step 3.5 Flash 模型</li>
+                        <li><i class="fas fa-check"></i> 基础代码生成与补全</li>
+                        <li><i class="fas fa-check"></i> 标准响应速度</li>
+                    </ul>
+                </div>
+
+                <!-- Pro Tier -->
+                <div class="pricing-card popular">
+                    <div class="popular-tag">最受欢迎</div>
+                    <div class="card-header">
+                        <h3>Pro</h3>
+                        <p class="desc">适合专业开发场景，满足复杂开发任务需求</p>
+                    </div>
+                    <div class="price-container">
+                        <div class="price-monthly show">
+                            <span class="currency">¥</span><span class="amount">79</span><span class="period">/月</span>
+                            <div class="usd-price">≈ $15 /mo</div>
+                        </div>
+                        <div class="price-yearly">
+                            <span class="currency">¥</span><span class="amount">759</span><span class="period">/年</span>
+                            <div class="usd-price">≈ $144 /yr</div>
+                        </div>
+                    </div>
+                    <a href="https://platform.stepfun.ai/subscribe?plan=pro"
+                        class="btn btn-primary btn-block btn-glow">立即订阅</a>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check"></i> <strong>300 prompts</strong> / 5小时</li>
+                        <li><i class="fas fa-check"></i> 包含 Starter 所有功能</li>
+                        <li><i class="fas fa-check"></i> 优先响应队列</li>
+                        <li><i class="fas fa-check"></i> 更长的上下文记忆</li>
+                    </ul>
+                </div>
+
+                <!-- Max Tier -->
+                <div class="pricing-card">
+                    <div class="card-header">
+                        <h3>Max</h3>
+                        <p class="desc">适合高级开发场景，满足海量编程辅助需求</p>
+                    </div>
+                    <div class="price-container">
+                        <div class="price-monthly show">
+                            <span class="currency">¥</span><span class="amount">199</span><span class="period">/月</span>
+                            <div class="usd-price">≈ $29 /mo</div>
+                        </div>
+                        <div class="price-yearly">
+                            <span class="currency">¥</span><span class="amount">1899</span><span
+                                class="period">/年</span>
+                            <div class="usd-price">≈ $348 /yr</div>
+                        </div>
+                    </div>
+                    <a href="https://platform.stepfun.ai/subscribe?plan=max" class="btn btn-outline btn-block">立即订阅</a>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check"></i> <strong>1000 prompts</strong> / 5小时</li>
+                        <li><i class="fas fa-check"></i> 包含 Pro 所有功能</li>
+                        <li><i class="fas fa-check"></i> 最高优先级响应</li>
+                        <li><i class="fas fa-check"></i> 早期功能优先体验</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pricing-note">
+                <p><i class="fas fa-info-circle"></i> Prompt 计量说明: 1 个 prompt 约等于 15-20 次模型调用的输入+输出消耗。系统会自动计算
+                    Credit，复杂任务可能消耗多个 prompts。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>开发者评价</h2>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="avatar">L</div>
+                        <div class="user-info">
+                            <h4>Li Ming</h4>
+                            <span>Full Stack Developer</span>
+                        </div>
+                    </div>
+                    <p class="review-text">"Step 3.5 Flash 的生成速度真的太快了！Coding Plan 的定价也非常合理，Pro 版本完全满足我的日常开发需求，强烈推荐。"</p>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="avatar">S</div>
+                        <div class="user-info">
+                            <h4>Sarah Chen</h4>
+                            <span>AI Engineer</span>
+                        </div>
+                    </div>
+                    <p class="review-text">"上下文窗口很大，能一次性把整个项目结构都塞进去分析。Max 版本的 1000 prompts 配额对于重度用户来说非常爽。"</p>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="avatar">J</div>
+                        <div class="user-info">
+                            <h4>James Wu</h4>
+                            <span>Indie Hacker</span>
+                        </div>
+                    </div>
+                    <p class="review-text">"对比了 Minimax 和 GLM，StepFun 在同等价格下的用量确实是最良心的。30% off 的活动很给力！"</p>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>常见问题</h2>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>如果在5小时内用完了限额怎么办？</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>限额是基于滚动的5小时窗口计算的。如果您的用量达到上限，可以等待配额恢复，或者在控制台购买额外的加油包。</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>什么是 Prompt 计量单位？</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>为了简化计费，我们将任务打包为 Prompt 单位。一个 Prompt 大约相当于 15-20 次模型交互（输入+输出）。这避免了复杂的 Token 计算，让您更专注于任务完成。</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>支持 MCP (Model Context Protocol) 吗？</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>目前 Coding Plan 主要针对模型推理能力计费。MCP 工具支持和额外的按月计费功能正在开发中，将在后续版本推出。</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>国内卡和国际卡的用量一致吗？</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>是的，为了简单统一，我们在国内和国际市场的用量标准保持完全一致。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="brand-name">StepFun</span>
+                    <p>&copy; 2026 StepFun. All rights reserved.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="https://platform.stepfun.ai">Platform</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Checkout Modal -->
+    <div id="checkout-modal" class="modal-overlay">
+        <div class="modal-container">
+            <div class="modal-header">
+                <h3>Complete your subscription</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="modal-left">
+                    <div class="section-title">Payment Method</div>
+                    <div class="payment-methods">
+                        <label class="payment-option">
+                            <input type="radio" name="payment" value="alipay" checked>
+                            <span class="payment-card">
+                                <i class="fab fa-alipay"></i> Alipay
+                            </span>
+                        </label>
+                        <label class="payment-option">
+                            <input type="radio" name="payment" value="wechat">
+                            <span class="payment-card">
+                                <i class="fab fa-weixin"></i> WeChat Pay
+                            </span>
+                        </label>
+                        <label class="payment-option">
+                            <input type="radio" name="payment" value="card">
+                            <span class="payment-card">
+                                <i class="fas fa-credit-card"></i> Card
+                            </span>
+                        </label>
+                    </div>
+
+                    <div class="section-title">Billing Information</div>
+                    <form class="billing-form">
+                        <div class="form-group">
+                            <label>Email Address</label>
+                            <input type="email" placeholder="you@example.com" value="developer@stepfun.ai">
+                        </div>
+                        <div class="form-group">
+                            <label>Name</label>
+                            <input type="text" placeholder="Full Name" value="StepFun Developer">
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-right">
+                    <div class="order-summary">
+                        <div class="section-title">Order Summary</div>
+                        <div class="summary-item">
+                            <span id="modal-plan-name">Pro Plan</span>
+                            <span id="modal-plan-price">¥79/mo</span>
+                        </div>
+                        <div class="summary-item">
+                            <span>Billing Cycle</span>
+                            <span id="modal-billing-cycle">Monthly</span>
+                        </div>
+                        <div class="summary-divider"></div>
+                        <div class="summary-total">
+                            <span>Total</span>
+                            <span id="modal-total-price">¥79</span>
+                        </div>
+                        <div class="summary-note">
+                            Recurring billing. Cancel anytime.
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button id="confirm-payment-btn" class="btn btn-primary btn-block">
+                    <span class="btn-text-content">Confirm Payment</span>
+                    <div class="spinner"></div>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
